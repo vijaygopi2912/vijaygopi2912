@@ -6,6 +6,7 @@
   <img src="https://img.shields.io/badge/DAX-1F6FEB?style=for-the-badge" alt="DAX"/>
   <img src="https://img.shields.io/badge/Power%20Query%20(M)-7C3AED?style=for-the-badge" alt="Power Query"/>
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/>
+  <img src="https://img.shields.io/badge/ServiceNow-62D84E?style=for-the-badge&logo=servicenow&logoColor=white" alt="ServiceNow"/>
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
@@ -18,6 +19,7 @@
 - 📊 I build **end-to-end Power BI solutions**: from raw spreadsheets to executive dashboards.
 - 🧱 I care about **solid foundations**: clean star-schema models, well-documented DAX, data-quality checks.
 - 🎨 And about **design that reads at a glance**: KPI-first layouts, clear navigation, no "(Blank)" surprises.
+- 💼 **7+ years of experience**, including 2.5 years in **ITSM reporting** (ServiceNow data, SLA tracking, daily / weekly / monthly reports for team managers).
 - 🌱 Currently focused on **IT operations analytics**: incidents, SLAs, backlog, workforce and cost.
 
 ---
@@ -45,6 +47,12 @@ An enterprise **IT Operations Command Center** built end to end in Power BI:
 
 ---
 
+### 🤖 Also building: [OPSPULSE](https://github.com/vijaygopi2912/opspulse-it-operations-platform)
+
+An **AI-powered IT Operations Intelligence Platform** in Python: incident analytics, SLA monitoring, workflow automation and intelligent IT support.
+
+---
+
 ### 🛠️ What I can help with
 
 - **Dashboards & reporting**: executive scorecards, operational command centers, drill-down analysis
@@ -54,4 +62,12 @@ An enterprise **IT Operations Command Center** built end to end in Power BI:
 
 ---
 
-<p align="center"><i>Open to collaborating on BI and analytics projects. Feel free to explore my repositories.</i></p>
+### 📫 Let's work together
+
+I'm **open to freelance and full-time BI / reporting work**: Power BI dashboards, Excel reporting automation, ITSM / SLA analytics.
+
+<p align="center">
+  <a href="mailto:vijaygopi2912@gmail.com"><img src="https://img.shields.io/badge/Email-vijaygopi2912%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
+
+<p align="center"><i>Based in Bengaluru, India · Happy to work with clients across time zones.</i></p>
